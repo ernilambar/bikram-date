@@ -31,7 +31,7 @@ Nice, create an issue on the [Plugin Repo](https://github.com/ernilambar/bikram-
 
 == Changelog ==
 
-= 1.0.0 - 2026-08-10 =
+= 1.0.1 - 2026-08-10 =
 - Added: implement updater
 
 = 1.0.0 - 2026-08-02 =

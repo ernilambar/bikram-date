@@ -23,7 +23,7 @@ No. It only changes how the date is displayed on the front end via the `get_the_
 
 = There is something cool you could add... =
 
-Nice, create an issue on the [Plugin Repo](https://github.com/ernilambar/bikram-date/issues) and let us know.
+Nice, create an issue on the [GitHub issue tracker](https://github.com/ernilambar/bikram-date/issues) and let us know.
 
 == Screenshots ==
 
@@ -32,7 +32,8 @@ Nice, create an issue on the [Plugin Repo](https://github.com/ernilambar/bikram-
 == Changelog ==
 
 = 1.0.1 - 2026-08-10 =
-- Added: implement updater
+
+* Added: plugin updater
 
 = 1.0.0 - 2026-08-02 =
 

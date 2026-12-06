@@ -6,6 +6,7 @@
 		"vendor/**/*",
 		"*.php",
 		"composer.json",
+		"LICENSE",
 		"readme.txt",
 		"!**/*.bak"
 	]

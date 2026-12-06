@@ -33,4 +33,4 @@ Run lint and build before submitting a pull request.
 
 ## License
 
-GPLv2 or later
+[GPLv2 or later](LICENSE)

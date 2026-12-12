@@ -29,6 +29,7 @@
 	"browserslist": "> 2%, last 2 versions, not dead",
 	"prettier": "@wordpress/prettier-config",
 	"devDependencies": {
+		"@nilambar/flatlog": "3.1.0",
 		"@wordpress/prettier-config": "^5.3.0",
 		"easy-replace-in-files": "^3.0.0",
 		"packtor": "^2.0.0",

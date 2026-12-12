@@ -33,8 +33,8 @@ Nice, create an issue on the [GitHub issue tracker](https://github.com/ernilamba
 
 = 1.0.1 - 2026-08-10 =
 
-* Added: plugin updater
+* Added: Plugin updater
 
 = 1.0.0 - 2026-08-02 =
 
-* Initial release.
+* Initial release
